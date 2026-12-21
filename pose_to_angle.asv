@@ -1,0 +1,15 @@
+function pose = pose_to_angle(angles)
+%UNTITLED9 Summary of this function goes here
+%   Detailed explanation goes here
+arguments (Input)
+    angles (6,1)
+end
+
+arguments (Output)
+    pose (4,4)
+end
+
+xi_1 = [0 0 0 0 0 1]';
+
+
+end
